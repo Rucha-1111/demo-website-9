@@ -1,0 +1,6 @@
+{
+  "name": "Apex Strategy Group",
+  "description": "A premium consulting firm website featuring strategic services, industry solutions, thought leadership, partner profiles, and global career opportunities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
